@@ -1,0 +1,54 @@
+C99_COUNTEREXAMPLE b=0.5 c=1.001:
+  pi      = [3.141592653589782, 3.141592653589807]  [0x1.921fb54442d02p+1, 0x1.921fb54442d35p+1]
+  d^2     = [0.007740417045080, 0.007740417045098]  [0x1.fb46a610e70ffp-8, 0x1.fb46a610eb581p-8]  (> 0.007)
+  F_proj  = [0.006539172955019, 0.006539172955035]  [0x1.ac8d1dfc152d4p-8, 0x1.ac8d1dfc19177p-8]  (> 0.005)
+  k*tan() = [0.002467403129629, 0.002467403129631]  [0x1.43684f7ee1059p-9, 0x1.43684f7ee10ddp-9]  (< 0.003)
+  gap     = [0.004071769825388, 0.004071769825404]  [0x1.0ad8f63ca4a65p-8, 0x1.0ad8f63ca894bp-8]  (> 0.003 => N_trap=1 < ceil(c)=2)
+  F_exact(1.001; 0.5) in [0.036133833, 0.037999221]  [0x1.2802246283f61p-5, 0x1.374a23f017e06p-5]
+C99_TRANSITIONS b=0.2 (gamma1 in [3.599146, 3.599148] [0x1.ccb0d5697bae1p+1, 0x1.ccb0d5697bb41p+1], F_inf in [0.182066, 0.186079] [0x1.74df72a9e9b89p-3, 0x1.7d16aa86f01e4p-3]):
+  m=1 (odd ): s_1 in (0.0725, 0.0760), exp(-2*gamma1*m) in [0x1.88183d79b0846p-11, 0x1.88183d79b114ep-11]
+  m=2 (even): s_2 in (0.0725, 0.0760), exp(-2*gamma1*m) in [0x1.2c451f482114dp-21, 0x1.2c451f4821f24p-21]
+  m=3 (odd ): s_3 in (0.0725, 0.0760), exp(-2*gamma1*m) in [0x1.cbe6467c95753p-32, 0x1.cbe6467c97ac7p-32]
+C99_TRANSITIONS b=0.5 (gamma1 in [6.083667, 6.083669] [0x1.855ad115eb97dp+2, 0x1.855ad115eb9c4p+2], F_inf in [0.036133, 0.038000] [0x1.2801c8e32d47cp-5, 0x1.3749c026131c1p-5]):
+  m=1 (odd ): s_1 in (0.0138, 0.0158), exp(-2*gamma1*m) in [0x1.5ccc155938e0dp-18, 0x1.5ccc155939bb8p-18]
+  m=2 (even): s_2 in (0.0138, 0.0158), exp(-2*gamma1*m) in [0x1.db3b7cbc9a9d9p-36, 0x1.db3b7cbc9cf1ap-36]
+  m=3 (odd ): s_3 in (0.0138, 0.0158), exp(-2*gamma1*m) in [0x1.43bfdc4ca55f6p-53, 0x1.43bfdc4ca8189p-53]
+C99_TRANSITIONS b=0.8 (gamma1 in [15.629225, 15.629227] [0x1.f4229ecdc0d91p+3, 0x1.f4229ecdc0ddfp+3], F_inf in [0.002048, 0.003184] [0x1.0c9003b481126p-9, 0x1.a141f380da72cp-9]):
+  m=1 (odd ): s_1 in (0.0005, 0.0014), exp(-2*gamma1*m) in [0x1.dee6dafbda3ap-46, 0x1.dee6dafbdce48p-46]
+  m=2 (even): s_2 in (0.0005, 0.0014), exp(-2*gamma1*m) in [0x0p+0, 0x1.ef2d0f5da7dd9p-84]
+  m=3 (odd ): s_3 in (0.0005, 0.0014), exp(-2*gamma1*m) in [0x0p+0, 0x1.ef2d0f5da7dd9p-84]
+C99_ALL_PASS
+
+=== C99 Sabotage Suite (1 Control + 4 Mutants) ===
+C99_COUNTEREXAMPLE b=0.5 c=1.001:
+  pi      = [3.141592653589782, 3.141592653589807]  [0x1.921fb54442d02p+1, 0x1.921fb54442d35p+1]
+  d^2     = [0.007740417045080, 0.007740417045098]  [0x1.fb46a610e70ffp-8, 0x1.fb46a610eb581p-8]  (> 0.007)
+  F_proj  = [0.006539172955019, 0.006539172955035]  [0x1.ac8d1dfc152d4p-8, 0x1.ac8d1dfc19177p-8]  (> 0.005)
+  k*tan() = [0.002467403129629, 0.002467403129631]  [0x1.43684f7ee1059p-9, 0x1.43684f7ee10ddp-9]  (< 0.003)
+  gap     = [0.004071769825388, 0.004071769825404]  [0x1.0ad8f63ca4a65p-8, 0x1.0ad8f63ca894bp-8]  (> 0.003 => N_trap=1 < ceil(c)=2)
+  F_exact(1.001; 0.5) in [0.036133833, 0.037999221]  [0x1.2802246283f61p-5, 0x1.374a23f017e06p-5]
+C99_TRANSITIONS b=0.2 (gamma1 in [3.599146, 3.599148] [0x1.ccb0d5697bae1p+1, 0x1.ccb0d5697bb41p+1], F_inf in [0.182066, 0.186079] [0x1.74df72a9e9b89p-3, 0x1.7d16aa86f01e4p-3]):
+  m=1 (odd ): s_1 in (0.0725, 0.0760), exp(-2*gamma1*m) in [0x1.88183d79b0846p-11, 0x1.88183d79b114ep-11]
+  m=2 (even): s_2 in (0.0725, 0.0760), exp(-2*gamma1*m) in [0x1.2c451f482114dp-21, 0x1.2c451f4821f24p-21]
+  m=3 (odd ): s_3 in (0.0725, 0.0760), exp(-2*gamma1*m) in [0x1.cbe6467c95753p-32, 0x1.cbe6467c97ac7p-32]
+C99_TRANSITIONS b=0.5 (gamma1 in [6.083667, 6.083669] [0x1.855ad115eb97dp+2, 0x1.855ad115eb9c4p+2], F_inf in [0.036133, 0.038000] [0x1.2801c8e32d47cp-5, 0x1.3749c026131c1p-5]):
+  m=1 (odd ): s_1 in (0.0138, 0.0158), exp(-2*gamma1*m) in [0x1.5ccc155938e0dp-18, 0x1.5ccc155939bb8p-18]
+  m=2 (even): s_2 in (0.0138, 0.0158), exp(-2*gamma1*m) in [0x1.db3b7cbc9a9d9p-36, 0x1.db3b7cbc9cf1ap-36]
+  m=3 (odd ): s_3 in (0.0138, 0.0158), exp(-2*gamma1*m) in [0x1.43bfdc4ca55f6p-53, 0x1.43bfdc4ca8189p-53]
+C99_TRANSITIONS b=0.8 (gamma1 in [15.629225, 15.629227] [0x1.f4229ecdc0d91p+3, 0x1.f4229ecdc0ddfp+3], F_inf in [0.002048, 0.003184] [0x1.0c9003b481126p-9, 0x1.a141f380da72cp-9]):
+  m=1 (odd ): s_1 in (0.0005, 0.0014), exp(-2*gamma1*m) in [0x1.dee6dafbda3ap-46, 0x1.dee6dafbdce48p-46]
+  m=2 (even): s_2 in (0.0005, 0.0014), exp(-2*gamma1*m) in [0x0p+0, 0x1.ef2d0f5da7dd9p-84]
+  m=3 (odd ): s_3 in (0.0005, 0.0014), exp(-2*gamma1*m) in [0x0p+0, 0x1.ef2d0f5da7dd9p-84]
+CONTROL_PASS
+MUTANT_1_CAUGHT: d^2(1/2) enclosure [0x1.a0fe3cc83d589p+0, 0x1.a0fe3cc83d5dp+0] outside (0.007, 0.009)
+MUTANT_2_CAUGHT: at c=1.020, F_ce_full [0x1.2802117fde007p-5, 0x1.374a0f5750e1fp-5] fails to exceed k*tan(k*0.020) [0x1.94645d0a2a12fp-5, 0x1.94645d0a2a1e4p-5]
+MUTANT_3_CAUGHT: claimed rate [0x1.c00dd9c5950fcp-6, 0x1.c00dd9c59560fp-6] exceeds e^(-2*gamma1*1) upper bound 0x1.88183d79b114ep-11
+MUTANT_4_CAUGHT: inverted reciprocal fails exact containment [0x1.7d78400000002p+23, 0x1.7d783fffffffep+23]
+SABOTAGE_ALL_PASS (control=0, mutants=1..4 caught)
+
+C99 Compiler Hygiene:
+  GCC: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+  FMA=0 (objdump -d FMA lines: O0=0 O1=0 O2=0 O3=0 san=0)
+  -O0 == -O2 (SHA-256: 0af9ae10ea8b6f47f86a01a68f4e996468bdeaa2777706daac3d5f30a84f12ce)
+  -O0 == -O1 == -O2 == -O3 == GCC-O1-UBSan byte-identical (sabotage SHA-256: 26fd47bf065488595da987b82fc6373c59ad99fe00c1b467cc15b1915a34bf7b)
+  libm=none (compiled without -lm)

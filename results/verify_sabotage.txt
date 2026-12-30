@@ -1,0 +1,6 @@
+CONTROL_PASS: control passed
+MUTANT_1_CAUGHT: d^2(1/2)=1.628879 outside (0.007, 0.008)
+MUTANT_2_CAUGHT: mean-mode drive k*tan(pi*1/50/2)<=0.049397 exceeds projection bound 0.005874
+MUTANT_3_CAUGHT: rate factor 2.279799e-03 violates e^(-2*gamma1) bound 5.197483e-06
+MUTANT_4_CAUGHT: odd-parity weight 6.083606 <= gamma1=6.083668
+SABOTAGE_CHECKS: PASS

@@ -1,0 +1,16 @@
+=== Adversarial Boundary-Hypothesis Scan (MT-425) ===
+  edge b= 1e-6: h=0.999999, d^2=1.894297e-01 > 0, gamma1=2.72070 > sqrt(3)*pi/2
+  edge b= 1e-3: h=0.999, d^2=1.886212e-01 > 0, gamma1=2.72433 > sqrt(3)*pi/2
+  edge b=  0.2: h=0.8, d^2=7.063914e-02 > 0, gamma1=3.59915 > sqrt(3)*pi/2
+  edge b=  0.5: h=0.5, d^2=7.740417e-03 > 0, gamma1=6.08367 > sqrt(3)*pi/2
+  edge b=  0.8: h=0.2, d^2=8.537305e-05 > 0, gamma1=15.62923 > sqrt(3)*pi/2
+  edge b=  0.9: h=0.1, d^2=2.696286e-06 > 0, gamma1=31.37663 > sqrt(3)*pi/2
+  edge b= 0.99: h=0.01, d^2=2.705713e-11 > 0, gamma1=314.15534 > sqrt(3)*pi/2
+  edge b=0.999: h=0.001, d^2=2.705807e-16 > 0, gamma1=3141.59226 > sqrt(3)*pi/2
+  edge m=0: interior ground test slope -k*sin(pi*b) < 0 across b in {0.01, 0.5, 0.99} gives N_trap >= 1 for any c > 0; sub-unit upper bound yields N_trap = 1 for 0 < c < 1
+  edge c=m (m=1..4, s=0): strict (< k^2) Dirichlet core sum = m-1 plus 1 zero-shifted direction; global unique continuation forces m subthreshold levels
+  thin-gap b=0.9: d^2/h^5 = 0.269628617 (target pi^4/360 = 0.270580808)
+  thin-gap b=0.99: d^2/h^5 = 0.270571271 (target pi^4/360 = 0.270580808)
+  thin-gap b=0.999: d^2/h^5 = 0.270580713 (target pi^4/360 = 0.270580808)
+  edge exclusions: b <= 0, b >= 1, c <= 0 outside hypothesis domain
+BOUNDARY_SCAN: PASS

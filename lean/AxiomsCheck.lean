@@ -1,0 +1,6 @@
+import WaveguideDelayed
+
+#print axioms WaveguideDelayed.waveguide_trace_slack
+#print axioms WaveguideDelayed.waveguide_zero_trace_count
+#print axioms WaveguideDelayed.waveguide_unique_crossing
+#print axioms WaveguideDelayed.waveguide_exp_offset

@@ -1,0 +1,31 @@
+{
+  "title": "Exact Delayed Trapped-Mode Transitions in a Two-Dimensional Neumann Waveguide with a Symmetric Rectangular Obstacle",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/neumann-waveguide-delayed-trapped-modes",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For the two-dimensional Neumann acoustic waveguide with a symmetric rectangular obstacle Omega(b, c) = (R x (-1, 1)) \\ ([-c, c] x [-b, b]) (0 &lt; b &lt; 1, c &gt; 0) restricted to the y-antisymmetric subspace (essential spectrum [k^2, infinity), k = pi/2), we prove three exact spectral results. First, while Hawkins and Parnovski showed that the trapped-mode count below threshold approaches ceil(c) in the fixed-c thin-gap limit b -&gt; 1-, a universal ceil(c) rule fails at finite obstacle width: via an explicit squared transverse trace inequality with slack d^2 = 1/2 + 1/pi - 8/pi^2 &gt; 0.007, we prove N_trap(1/2, 1.001) = 1 &lt; ceil(c) = 2 without modal truncation. Second, for every integer m &gt;= 1 and c = m + s (0 &lt; s &lt; 1), an exact trace-energy variational functional F(c; b) yields a unique delayed transition s_m(b) in (0, 1) solving k tan(k s) = F(m + s; b), with N_trap(b, m + s) = m for 0 &lt;= s &lt;= s_m(b) and m + 1 for s_m(b) &lt; s &lt; 1. Third, as m -&gt; infinity, s_m(b) converges to s_inf(b) = (1/k) arctan(F_inf(b)/k) at exact exponential rate O(exp(-2 gamma_1 m)), alternating strictly from above for odd m and from below for even m, where gamma_1 = sqrt((pi/(1-b))^2 - k^2). All algebraic and counting cores are formalized in standalone Lean 4.36.0 (zero sorry, standard axioms only) and cross-checked by a zero-libm C99 interval certifier and 75-digit mpmath and finite-difference verifiers.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "acoustic waveguide",
+    "trapped modes",
+    "Neumann Laplacian",
+    "variational trace decomposition",
+    "exponential convergence",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

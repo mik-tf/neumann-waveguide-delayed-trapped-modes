@@ -1,0 +1,5 @@
+EXACT_RATIONAL_CHECKS: PASS
+  d^2(1/2) in [0.007740417045, 0.007740417046] (> 0.007)
+  [d_lo/(1+d_lo)]^2 >= 0.005873531084 (> 0.005)
+  k*tan(pi/2000) <= 0.002467407189 (< 0.003)
+  zero-trace counts m=0..30 (ceil/floor parity split), ratio monotonicity m=1..9, tanh/coth identities: ALL PASS

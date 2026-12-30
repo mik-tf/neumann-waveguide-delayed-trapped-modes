@@ -1,0 +1,5 @@
+name = "WaveguideDelayed"
+defaultTargets = ["WaveguideDelayed"]
+
+[[lean_lib]]
+name = "WaveguideDelayed"
