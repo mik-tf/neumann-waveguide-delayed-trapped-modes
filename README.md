@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-30. (DOI: [10.5281/zenodo.25798710](https://doi.org/10.5281/zenodo.25798710))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798710.svg)](https://doi.org/10.5281/zenodo.25798710)
 
 Exact variational characterization, analytical disproof of the universal `ceil(c)` count at `(b, c) = (1/2, 1.001)`, unique delayed transition `s_m(b) in (0, 1)`, and alternating `O(exp(-2 gamma_1 m))` convergence to `s_inf(b)` for trapped modes below `pi^2 / 4` in a 2D Neumann acoustic waveguide with symmetric rectangle `[-c, c] x [-b, b]`.
 
@@ -41,7 +43,7 @@ make lean       # builds Lean 4.36.0 proofs and runs leanchecker
 
 ## Cite as
 
-Michaël Perreault, *Exact Delayed Trapped-Mode Transitions in a Two-Dimensional Neumann Waveguide with a Symmetric Rectangular Obstacle*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact Delayed Trapped-Mode Transitions in a Two-Dimensional Neumann Waveguide with a Symmetric Rectangular Obstacle*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

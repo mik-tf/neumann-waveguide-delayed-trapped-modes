@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35J05, 47A75, 76Q05 (secondary).
 
-*Version 1.0, 2026-12-30. A DOI will be assigned on archival release. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-30. DOI: [doi:10.5281/zenodo.25798710](https://doi.org/10.5281/zenodo.25798710). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -338,7 +338,7 @@ This work sits strictly between the integer-bracketing bounds of Khallaf, Parnov
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/neumann-waveguide-delayed-trapped-modes; the archived DOI is added in version 1.0.1. The zero-`libm` C99 certifier (`code/verify_waveguide.c`, `code/run_c99.sh`) compiles under `-std=c99`, `-pedantic`, `-Wall -Wextra -Werror`, `-ffp-contract=off -mno-fma`, and `-fno-builtin` with `FMA=0` across `-O0`, `-O1`, `-O2`, `-O3`, and `-O1 -fsanitize=undefined`, identical digests on GCC 15.2.0 and 13.3.0 (prefix `0af9ae10ea8b6f47`, full SHA-256 in `results/c99_certify.txt`), and a 5-case sabotage suite (`1` control, `4` caught mutants). Re-run with `make c99`, `make check`, `make mpmath`, `make scan`, `make sabotage`, `make figures`, `make pdf`, and `make lean`.
+The code and data are archived at https://github.com/mik-tf/neumann-waveguide-delayed-trapped-modes (DOI: 10.5281/zenodo.25798710). The zero-`libm` C99 certifier (`code/verify_waveguide.c`, `code/run_c99.sh`) compiles under `-std=c99`, `-pedantic`, `-Wall -Wextra -Werror`, `-ffp-contract=off -mno-fma`, and `-fno-builtin` with `FMA=0` across `-O0`, `-O1`, `-O2`, `-O3`, and `-O1 -fsanitize=undefined`, identical digests on GCC 15.2.0 and 13.3.0 (prefix `0af9ae10ea8b6f47`, full SHA-256 in `results/c99_certify.txt`), and a 5-case sabotage suite (`1` control, `4` caught mutants). Re-run with `make c99`, `make check`, `make mpmath`, `make scan`, `make sabotage`, `make figures`, `make pdf`, and `make lean`.
 
 # Acknowledgements {#sec.ack .unnumbered}
 
